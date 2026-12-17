@@ -283,6 +283,22 @@
       "oAP" : "\/case-studies\/360designsystem\/index.html",
       "oF" : 0
     },
+    "\/case-studies\/cph-org\/index.html" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/case-studies\/cph-org\/index.html",
+      "oF" : 0
+    },
+    "\/case-studies\/cph-org\/index.kit" : {
+      "cB" : 0,
+      "ft" : 2048,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/case-studies\/cph-org\/index.html",
+      "oF" : 0
+    },
     "\/case-studies\/index.html" : {
       "cB" : 0,
       "ft" : 8192,
@@ -7746,6 +7762,49 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/img\/cph-ces-chart.svg" : {
+      "ft" : 2097152,
+      "miP" : 0,
+      "oA" : 2,
+      "oAP" : "\/img\/cph-ces-chart.svg",
+      "oF" : 0,
+      "opt" : 0,
+      "plM" : 52780316221407,
+      "prP" : 0
+    },
+    "\/img\/cph-ecommerce-hero-placeholder.svg" : {
+      "ft" : 2097152,
+      "miP" : 0,
+      "oA" : 2,
+      "oAP" : "\/img\/cph-ecommerce-hero-placeholder.svg",
+      "oF" : 0,
+      "opt" : 0,
+      "plM" : 52780316221407,
+      "prP" : 0
+    },
+    "\/img\/cph-feedback-loop.svg" : {
+      "ft" : 2097152,
+      "miP" : 0,
+      "oA" : 2,
+      "oAP" : "\/img\/cph-feedback-loop.svg",
+      "oF" : 0,
+      "opt" : 0,
+      "plM" : 52780316221407,
+      "prP" : 0
+    },
+    "\/img\/cph-org-desktop-mobile-mockup.png" : {
+      "ft" : 32768,
+      "iS" : 7348771,
+      "oA" : 0,
+      "oAP" : "\/img\/cph-org-desktop-mobile-mockup.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/img\/cphfaithcourses-01.png" : {
       "ft" : 32768,
       "iS" : 340295,
@@ -8354,6 +8413,32 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/img\/nate-in-the-woods.jpg" : {
+      "ft" : 16384,
+      "iS" : 211940,
+      "jF" : 0,
+      "oA" : 0,
+      "oAP" : "\/img\/nate-in-the-woods.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/img\/nate-in-the-woods.png" : {
+      "ft" : 32768,
+      "iS" : 1496223,
+      "oA" : 0,
+      "oAP" : "\/img\/nate-in-the-woods.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/img\/nate-paul-design-case-study.jpg" : {
       "ft" : 16384,
       "iS" : 144267,
@@ -8406,6 +8491,30 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/img\/paul-family-2026.jpg" : {
+      "ft" : 16384,
+      "iS" : 1303975,
+      "jF" : 0,
+      "oA" : 0,
+      "oAP" : "\/img\/paul-family-2026.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/img\/paul-family-2026.webp" : {
+      "ft" : 8388608,
+      "iS" : 982978,
+      "oA" : 0,
+      "oAP" : "\/img\/paul-family-2026.webp",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-default",
+      "rq" : 75
+    },
     "\/img\/photo-of-nate-paul.png" : {
       "ft" : 32768,
       "iS" : 94535,
@@ -8424,6 +8533,30 @@
       "iS" : 5360,
       "oA" : 0,
       "oAP" : "\/img\/photo-of-nate-paul.webp",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-default",
+      "rq" : 75
+    },
+    "\/img\/photo-of-nate.png" : {
+      "ft" : 32768,
+      "iS" : 1433597,
+      "oA" : 0,
+      "oAP" : "\/img\/photo-of-nate.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
+    "\/img\/photo-of-nate.webp" : {
+      "ft" : 8388608,
+      "iS" : 38238,
+      "oA" : 0,
+      "oAP" : "\/img\/photo-of-nate.webp",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,

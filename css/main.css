@@ -2145,15 +2145,36 @@ section#hero .center-middle {
   margin: auto;
 }
 
+.home #hero .wrapper .hero-background {
+  display: block;
+  margin-bottom: 3em;
+}
+@media (min-width: 767px) {
+  .home #hero .wrapper {
+    min-height: 50vh;
+    display: flex;
+    gap: 60px;
+    /* align-content: center; */
+    align-items: center;
+  }
+  .home #hero .wrapper .hero-background {
+    flex: 2;
+    margin-bottom: 0;
+  }
+  .home #hero .wrapper .hero-text {
+    flex: 4;
+  }
+}
+
 #work {
   padding-top: 0;
 }
 
 .avatar {
-  border-radius: 10%;
-  max-width: 175px;
+  border-radius: 1.5em;
+  max-width: 475px;
+  width: 100%;
   height: auto;
-  margin-bottom: 1.5em;
 }
 
 .work-example {

@@ -187,15 +187,40 @@ section#hero {
 	// }
 }
 
+.home #hero .wrapper {
+	.hero-background {
+		display: block;
+		margin-bottom: $base-spacing * 2;
+	}
+
+	@media (min-width: 767px) {
+		min-height: 50vh;
+		display: flex;
+	gap: 60px;
+	/* align-content: center; */
+	align-items: center;
+
+		.hero-background {
+		flex: 2;
+		margin-bottom: 0;
+		}
+
+		.hero-text {
+		flex: 4;
+		}
+	}
+}
+
 #work {
 	padding-top: 0;
 }
 
 .avatar {
-	border-radius: 10%;
-	max-width: 175px;
+	border-radius: $base-spacing;
+	max-width: 475px;
+	width: 100%;
 	height: auto;
-	margin-bottom: $base-spacing;
+	// margin-bottom: $base-spacing;
 }
 
 .work-example {
