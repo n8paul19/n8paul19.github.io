@@ -8541,7 +8541,7 @@
     },
     "\/img\/photo-of-nate.png" : {
       "ft" : 32768,
-      "iS" : 1433597,
+      "iS" : 1449199,
       "oA" : 0,
       "oAP" : "\/img\/photo-of-nate.png",
       "oF" : 0,
@@ -8554,7 +8554,7 @@
     },
     "\/img\/photo-of-nate.webp" : {
       "ft" : 8388608,
-      "iS" : 38238,
+      "iS" : 80090,
       "oA" : 0,
       "oAP" : "\/img\/photo-of-nate.webp",
       "oF" : 0,
@@ -8928,6 +8928,14 @@
       "oF" : 0,
       "sC" : 1,
       "tS" : 0
+    },
+    "\/Nate Paul Resume.pdf" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
+      "oA" : 0,
+      "oAP" : "\/Nate Paul Resume.pdf",
+      "oF" : 0
     },
     "\/Nate-Paul-Design-Resume.pdf" : {
       "cB" : 0,

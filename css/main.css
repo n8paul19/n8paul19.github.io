@@ -2076,7 +2076,12 @@ footer {
 
 section {
   display: inline-block;
-  padding: 4.5em 0;
+  padding: 1.5em 0;
+}
+@media (min-width: 768px) {
+  section {
+    padding: 4.5em 0;
+  }
 }
 
 .wrapper {
